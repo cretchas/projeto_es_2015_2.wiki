@@ -1,0 +1,1 @@
+SPLArch is a web application that helps software development documentation, allowing the issuance of personalized documents with different views of software implementation
