@@ -8,3 +8,4 @@ O sistema contém diferentes tipos de usuários, cada um possui acesso a diversa
 ## **3. Login**
 Para ter acesso às funcionalidades do sistema, é necessário que o usuário possua seus dados de acesso, sendo eles o username e o password, que deverão ser digitados nos campos correspondentes, conforme a imagem abaixo:
 
+![Figura 1](C:\Users\Atendimento\Pictures\figura 1.png)
