@@ -8,9 +8,8 @@ O sistema contém diferentes tipos de usuários, cada um possui acesso a diversa
 ## **3. Login**
 Para ter acesso às funcionalidades do sistema, é necessário que o usuário possua seus dados de acesso, sendo eles o username e o password, que deverão ser digitados nos campos correspondentes, conforme a imagem abaixo:
 
+## **4. Tela Home**
 
-
-**## 4. Tela Home**
 Após efetuar o login, você terá acesso à tela inicial do sistema, contendo todos os recursos disponíveis ao seu tipo de usuário.
 
 O sistema possui quatro menus principais (Architecture, Auth, Requirement e Scoping) compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
@@ -34,5 +33,3 @@ No menu Architecture (Figura 8) é possível adicionar  ou alterar APIs, DSSAs, 
 
 ## 9. Cadastrar, Alterar ou Remover APIs
 Para adicionar uma API clique sobre a opção denominada APIs no menu ilustrado na figura 8. Você será direcionada para a tela a seguir:
-
-![Figura 1](C:\Users\Atendimento\Pictures\figura 1.png)
