@@ -38,8 +38,7 @@ No campo Name digite um nome para a API, em Version informe a versão e em Speci
 Você será direcionado para a tela ilustrada na figura 10, onde será exibida todas as APIs cadastras até o momento.
 Para deletar uma API, selecione-a e em seguida, no menu Action selecione a opção Delete selected API, feito isso, basta confirmar a exclusão na  próxima tela clicando em Yes, I’m sure.
 
-
-10. Cadastrar, Alterar ou Remover um DSSA
+**## 10. Cadastrar, Alterar ou Remover um DSSA**
 Para adicionar um DSSA clique sobre a opção denominada DSSAs no menu ilustrado na figura 8. Você será direcionada para a tela ilustrada na figura 11.
 No campo Name digite um nome para o DSSA, em Description uma breve descrição, em References selecione as referências disponíveis que deseja adicionar ou cadastre uma nova clicando sobre o ícone verde, em Technology selecione as tecnologias disponíveis ou cadastre uma nova clicando sobre o ícone verde, em Scenarios selecione os cenários disponíveis que deseja adicionar ou cadastre um novo clicando sobre o ícone verde. Caso não preencha todos os campos, uma mensagem de erro será apresentada.
 
