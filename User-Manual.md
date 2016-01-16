@@ -38,7 +38,7 @@ No campo Name digite um nome para a API, em Version informe a versão e em Speci
 Você será direcionado para a tela ilustrada na figura 10, onde será exibida todas as APIs cadastras até o momento.
 Para deletar uma API, selecione-a e em seguida, no menu Action selecione a opção Delete selected API, feito isso, basta confirmar a exclusão na  próxima tela clicando em Yes, I’m sure.
 
-**## 10. Cadastrar, Alterar ou Remover um DSSA**
+## 10. Cadastrar, Alterar ou Remover um DSSA
 
 Para adicionar um DSSA clique sobre a opção denominada DSSAs no menu ilustrado na figura 8. Você será direcionada para a tela ilustrada na figura 11.
 No campo Name digite um nome para o DSSA, em Description uma breve descrição, em References selecione as referências disponíveis que deseja adicionar ou cadastre uma nova clicando sobre o ícone verde, em Technology selecione as tecnologias disponíveis ou cadastre uma nova clicando sobre o ícone verde, em Scenarios selecione os cenários disponíveis que deseja adicionar ou cadastre um novo clicando sobre o ícone verde. Caso não preencha todos os campos, uma mensagem de erro será apresentada.
@@ -53,7 +53,7 @@ No campo Name digite o nome do cenário, em Nf requirement  selecione os requisi
 Para adicionar uma Reference clique sobre a opção denominada References no menu ilustrado na figura 8.  Você será direcionada para a tela ilustrada na figura 13.
 No campo Title digite o título da obra a ser adicionada, em Author o nome do  autor do mesmo e em Description uma breve descrição a cerca do material. Depois clique em Save.
 
-**## 13. Cadastrar, Alterar ou Remover Technologys**
+## 13. Cadastrar, Alterar ou Remover Technologys
 
 Para adicionar uma Technology clique sobre a opção denominada Technologys no menu ilustrado na figura 8.  Você será direcionada para a tela ilustrada na figura 14.
 No campo API clique sobre as APIs que desejada para adiciona-las à tecnologia que esta sendo criada. Para adicionar todas as APIs disponíveis clique em Choose all ou cadastre uma nova clicando sobre o ícone verde. 
