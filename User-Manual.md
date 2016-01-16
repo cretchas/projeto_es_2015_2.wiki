@@ -9,3 +9,23 @@ O sistema contém diferentes tipos de usuários, cada um possui acesso a diversa
 Para ter acesso às funcionalidades do sistema, é necessário que o usuário possua seus dados de acesso, sendo eles o username e o password, que deverão ser digitados nos campos correspondentes, conforme a imagem abaixo:
 
 ![Figura 1](C:\Users\Atendimento\Pictures\figura 1.png)
+
+
+**## 4. Tela Home**
+Após efetuar o login, você terá acesso à tela inicial do sistema, contendo todos os recursos disponíveis ao seu tipo de usuário.
+
+O sistema possui quatro menus principais (Architecture, Auth, Requirement e Scoping) compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
+
+## **5. Auth**
+No menu Auth é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
+
+## **6. Cadastrar ou Alterar Grupo**
+Para cadastrar um novo grupo, no submenu denominado Group clique na opção Add para adicionar ou Change para alterar um grupo, você será direcionado para a janela ilustrada na figura 4.
+No campo Name digite o nome que deseja para o grupo, em seguida escolha as permissões que deseja atribuir para o mesmo. Dê um clique duplo sobre a função desejada ou clique em Choose all para permitir o acesso total ao sistema.  No menu Chosen Permissions aparecerá todas as permissões atribuídas ao grupo. Para removê-las individualmente selecione-a e em seguida clique em Delete, caso queira remover todas as permissões, a opção é o Remove All.
+
+## **7. Cadastrar ou Alterar Usuário**
+
+Para cadastrar um novo usuário, no submenu denominado User clique na opção Add para adicionar ou Change para alterar um usuário, você será direcionado para a janela ilustrada na figura 5.
+No campo Name digite o nome que deseja para o usuário, em Password digite uma senha, Password Confimation repita a senha. Clique em Save para ser direcionado para a tela ilustrada na figura 6 e continuar o cadastro.
+
+O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em Choose all para permitir o acesso total ao sistema.  No menu Chosen Permissions aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em Delete, caso queira remover todas as permissões a opção é o Remove All. Este procedimento é ilustrado nas figuras 6 e 7, respectivamente.
