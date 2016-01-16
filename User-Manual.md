@@ -80,7 +80,8 @@ Em Feature selecione as features disponíveis ou clique no ícone verde para adi
 
 ## **18. Cadastrar, Alterar ou Remover Feature binding times**
 
-19. Cadastrar, Alterar ou Remover Features
+## **19. Cadastrar, Alterar ou Remover Features**
+
 No campo Name digite o nome da  Feature, em Description faça uma breve descrição, em Type defina o seu tipo, em  Variability selecione uma classificação para a mesma, em Binding time selecione uma Binding disponível ou clique no ícone verde para adicionar uma nova, em Parent selecione um entre as opções disponíveis ou clique no ícone verde para adicionar  uma, em Glossary selecione as palavras desejadas. Para adicionar todas clique em Choose all. Para removê-los individualmente selecione-a, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas a opção é o Remove All.
 
 ## **20. Cadastrar, Alterar ou Remover Glossary**
