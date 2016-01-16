@@ -29,3 +29,9 @@ Para cadastrar um novo usuário, no submenu denominado User clique na opção Ad
 No campo Name digite o nome que deseja para o usuário, em Password digite uma senha, Password Confimation repita a senha. Clique em Save para ser direcionado para a tela ilustrada na figura 6 e continuar o cadastro.
 
 O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em Choose all para permitir o acesso total ao sistema.  No menu Chosen Permissions aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em Delete, caso queira remover todas as permissões a opção é o Remove All. Este procedimento é ilustrado nas figuras 6 e 7, respectivamente.
+
+## **8. Architecture**
+No menu Architecture (Figura 8) é possível adicionar  ou alterar APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies. Todas essas opções serão detalhadas nos próximos tópicos.
+
+## **9. Cadastrar, Alterar ou Remover APIs **
+Para adicionar uma API clique sobre a opção denominada APIs no menu ilustrado na figura 8. Você será direcionada para a tela a seguir:
