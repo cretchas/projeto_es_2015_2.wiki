@@ -33,5 +33,5 @@ O próximo passo é incluir informações adicionais sobre o usuário, seleciona
 ## **8. Architecture**
 No menu Architecture (Figura 8) é possível adicionar  ou alterar APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies. Todas essas opções serão detalhadas nos próximos tópicos.
 
-## *9. Cadastrar, Alterar ou Remover APIs *
+## 9. Cadastrar, Alterar ou Remover APIs
 Para adicionar uma API clique sobre a opção denominada APIs no menu ilustrado na figura 8. Você será direcionada para a tela a seguir:
