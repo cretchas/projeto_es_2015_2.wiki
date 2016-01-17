@@ -15,6 +15,8 @@ Após efetuar o login, você terá acesso à tela inicial do sistema, contendo t
 
 O sistema possui quatro menus principais (Architecture, Auth, Requirement e Scoping) compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
 
+![Figura 1](http://imageshack.com/a/img903/7726/WZGEQV.png)
+
 ## **5. Auth**
 No menu Auth é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
 
