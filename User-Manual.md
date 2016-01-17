@@ -112,22 +112,34 @@ No campo Name digite o nome do requisito, em Description faça uma breve descri�
 No campo Name digite o nome do Use cases ,em Description faça uma breve descrição, em Owner selecione os atores envolvidos com o mesmo ou clique no ícone verde para adicionar um novo. Para adicionar todos os atores disponíveis clique em Choose all. Para removê-los do caso de uso individualmente selecione-o, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o Remove All. 
 Em Feature selecione as features disponíveis ou clique no ícone verde para adicionar uma nova. Para adicionar todas os as features disponíveis clique em Choose all. Caso queira remover todas a opção é o Remove All. Depois clique em Save. Este processo é ilustrado na figura 18.
 
+![Figura 18](http://imageshack.com/a/img911/4306/Tuct1l.png)
+![Figura 19](http://imageshack.com/a/img903/1865/KB2TYZ.png)
 
 ## **18. Cadastrar, Alterar ou Remover Feature binding times**
+
+![Figura 20](http://imageshack.com/a/img905/7894/Z6enbH.png)
 
 ## **19. Cadastrar, Alterar ou Remover Features**
 
 No campo Name digite o nome da  Feature, em Description faça uma breve descrição, em Type defina o seu tipo, em  Variability selecione uma classificação para a mesma, em Binding time selecione uma Binding disponível ou clique no ícone verde para adicionar uma nova, em Parent selecione um entre as opções disponíveis ou clique no ícone verde para adicionar  uma, em Glossary selecione as palavras desejadas. Para adicionar todas clique em Choose all. Para removê-los individualmente selecione-a, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas a opção é o Remove All.
 
+![Figura 21](http://imageshack.com/a/img633/8620/lsDmwe.png)
+![Figura 22](http://imageshack.com/a/img903/1865/KB2TYZ.png)
+
 ## **20. Cadastrar, Alterar ou Remover Glossary**
 
 No campo Term digite o termo e em Definition descreva a definição do mesmo. Depois, clique em Save. A figura abaixo ilustra este processo:
 
+![Figura 23](http://imageshack.com/a/img910/5038/2jqRmG.png)
 ## **21. Cadastrar, Alterar ou Remover Products**
 
 No campo Name digite o nome do Product , em Description faça uma descrição para ele. Em Feature selecione as features disponíveis. Depois clique em Save. Este processo é ilustrado na figura 22.
+
+![Figura 24](http://imageshack.com/a/img903/1865/KB2TYZ.png)
 
 ## **22. Cadastrar, Alterar ou Remover Projects**
 
 No campo Name digite o nome do Project , em Description faça a sua descrição.  No campo Product clique sobre os produtos que deseja para adicionar . Para adicionar todos clique em Choose all ou cadastre um novo clicando sobre o ícone verde. 
 Para removê-los do Project individualmente selecione-o, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o Remove All.
+
+![Figura 25](http://imageshack.com/a/img633/3717/Yuhs8r.png)
