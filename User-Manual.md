@@ -34,7 +34,13 @@ No campo Name digite o nome que deseja para o grupo, em seguida escolha as permi
 Para cadastrar um novo usuário, no submenu denominado User clique na opção Add para adicionar ou Change para alterar um usuário, você será direcionado para a janela ilustrada na figura 5.
 No campo Name digite o nome que deseja para o usuário, em Password digite uma senha, Password Confimation repita a senha. Clique em Save para ser direcionado para a tela ilustrada na figura 6 e continuar o cadastro.
 
+![Figura 5](http://imageshack.com/a/img908/4466/ahhJ18.png)
+
 O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em Choose all para permitir o acesso total ao sistema.  No menu Chosen Permissions aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em Delete, caso queira remover todas as permissões a opção é o Remove All. Este procedimento é ilustrado nas figuras 6 e 7, respectivamente.
+
+![Figura 6]( http://imageshack.com/a/img910/8373/4Njo3D.png)
+
+![Figura 7](http://imageshack.com/a/img911/7825/fxr9BD.png)
 
 ## **8. Architecture**
 No menu Architecture (Figura 8) é possível adicionar  ou alterar APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies. Todas essas opções serão detalhadas nos próximos tópicos.
@@ -104,4 +110,3 @@ No campo Name digite o nome do Product , em Description faça uma descrição pa
 
 No campo Name digite o nome do Project , em Description faça a sua descrição.  No campo Product clique sobre os produtos que deseja para adicionar . Para adicionar todos clique em Choose all ou cadastre um novo clicando sobre o ícone verde. 
 Para removê-los do Project individualmente selecione-o, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o Remove All.
-
