@@ -21,9 +21,13 @@ O sistema possui quatro menus principais (Architecture, Auth, Requirement e Scop
 ## **5. Auth**
 No menu Auth é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
 
+![Figura 3](http://imageshack.com/a/img908/7200/Kx0MyZ.png)
+
 ## **6. Cadastrar ou Alterar Grupo**
 Para cadastrar um novo grupo, no submenu denominado Group clique na opção Add para adicionar ou Change para alterar um grupo, você será direcionado para a janela ilustrada na figura 4.
 No campo Name digite o nome que deseja para o grupo, em seguida escolha as permissões que deseja atribuir para o mesmo. Dê um clique duplo sobre a função desejada ou clique em Choose all para permitir o acesso total ao sistema.  No menu Chosen Permissions aparecerá todas as permissões atribuídas ao grupo. Para removê-las individualmente selecione-a e em seguida clique em Delete, caso queira remover todas as permissões, a opção é o Remove All.
+
+![Figura 4](http://imageshack.com/a/img908/7200/Kx0MyZ.png)
 
 ## **7. Cadastrar ou Alterar Usuário**
 
