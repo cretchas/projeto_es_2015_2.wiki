@@ -56,20 +56,28 @@ No campo Name digite um nome para a API, em Version informe a versão e em Speci
 Você será direcionado para a tela ilustrada na figura 10, onde será exibida todas as APIs cadastras até o momento.
 Para deletar uma API, selecione-a e em seguida, no menu Action selecione a opção Delete selected API, feito isso, basta confirmar a exclusão na  próxima tela clicando em Yes, I’m sure.
 
+![Figura 10](http://imageshack.com/a/img903/9820/Lp3wod.png)
+
 ## 10. Cadastrar, Alterar ou Remover um DSSA
 
 Para adicionar um DSSA clique sobre a opção denominada DSSAs no menu ilustrado na figura 8. Você será direcionada para a tela ilustrada na figura 11.
 No campo Name digite um nome para o DSSA, em Description uma breve descrição, em References selecione as referências disponíveis que deseja adicionar ou cadastre uma nova clicando sobre o ícone verde, em Technology selecione as tecnologias disponíveis ou cadastre uma nova clicando sobre o ícone verde, em Scenarios selecione os cenários disponíveis que deseja adicionar ou cadastre um novo clicando sobre o ícone verde. Caso não preencha todos os campos, uma mensagem de erro será apresentada.
+
+![Figura 11](http://imageshack.com/a/img903/8593/Al0S4p.png)
 
 ## **11. Cadastrar, Alterar ou Remover Quality Scenario**
 
 Para adicionar um Quality Scenario clique sobre a opção denominada Quality Scenarios no menu ilustrado na figura 8. Você será direcionada para a tela ilustrada na figura 12.
 No campo Name digite o nome do cenário, em Nf requirement  selecione os requisitos disponíveis que farão parte do cenário que esta sendo criado ou cadastre um novo clicando sobre o ícone verde. No campo Scenario selecione os cenários disponíveis cadastre um novo clicando sobre o ícone verde. Depois clique em Save.
 
+![Figura 12](http://imageshack.com/a/img905/9850/QZVKSr.png)
+
 ## **12. Cadastrar, Alterar ou Remover Reference**
 
 Para adicionar uma Reference clique sobre a opção denominada References no menu ilustrado na figura 8.  Você será direcionada para a tela ilustrada na figura 13.
 No campo Title digite o título da obra a ser adicionada, em Author o nome do  autor do mesmo e em Description uma breve descrição a cerca do material. Depois clique em Save.
+
+![Figura 13](http://imageshack.com/a/img905/355/N5ho8P.png)
 
 ## 13. Cadastrar, Alterar ou Remover Technologys
 
@@ -77,18 +85,27 @@ Para adicionar uma Technology clique sobre a opção denominada Technologys no m
 No campo API clique sobre as APIs que desejada para adiciona-las à tecnologia que esta sendo criada. Para adicionar todas as APIs disponíveis clique em Choose all ou cadastre uma nova clicando sobre o ícone verde. 
 Para removê-las da Technology individualmente selecione-a, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas a opção é o Remove All.
 
+![Figura 14](http://imageshack.com/a/img907/5923/0VmHGc.png)
+
 ## **14. Cadastrar, Alterar ou Remover um Scenario Detail**
 
 Para adicionar uma Scenario Detail clique sobre a opção denominada Scenario Details no menu ilustrado na figura 8.  Você será direcionada para a tela ilustrada na figura 15 e 16.
 No campo Name  digite o nome, em Stimulus digite o estimulo do cenário, em Response digite os responsáveis pelo mesmo, em Strategya descreva a estratégia que será adotada, em Feature selecione as features disponíveis cenário ou cadastre uma nova clicando sobre o ícone verde, em Nf requirement  selecione os requisitos disponíveis que farão parte do cenário ou cadastre um novo clicando sobre o ícone verde. Depois clique em Save.
 
+![Figura 15](http://imageshack.com/a/img633/1102/IDP22i.png)
+
+![Figura 16](http://imageshack.com/a/img905/4740/oj3kQR.png)
+
 ## **15. Requirement**
 
 No menu Requirement  é possível realizar o cadastro de requisitos e de casos de uso.
 
+
 ## **16. Cadastrar, Alterar ou Remover Requeriments**
 
 No campo Name digite o nome do requisito, em Description faça uma breve descrição, em Status defina o estado em o mesmo se encontra, em Requirement type defina o seu tipo, em Priority defina o seu nível de prioridade/importância e em Observation adicione possíveis observações inerentes aquele requisito. Em Related Features  é possível realizar este requerements com as features do projeto, para isto, basta clicar em Add another Related Feature e selecionar as features disponíveis ou clicar no ícone verde para adicionar uma nova.
+
+![Figura 17](http://imageshack.com/a/img907/5859/T3su6R.png)
 
 ## **17. Cadastrar, Alterar ou Remover Use cases**
 
