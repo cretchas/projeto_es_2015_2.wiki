@@ -32,59 +32,62 @@ No campo **Name** digite o nome que deseja para o grupo, em seguida escolha as p
 
 ## **5.2. Cadastrar ou Alterar Usuário**
 
-Para cadastrar um novo usuário, no submenu denominado User clique na opção Add para adicionar ou Change para alterar um usuário, você será direcionado para a janela ilustrada na figura 5.
-No campo Name digite o nome que deseja para o usuário, em Password digite uma senha, Password Confimation repita a senha. Clique em Save para ser direcionado para a tela ilustrada na figura 6 e continuar o cadastro.
+Para cadastrar um novo usuário, no submenu denominado **User** clique na opção **Add** para adicionar ou **Change** para alterar um usuário, você será direcionado para a janela ilustrada na figura abaixo:
 
 ![Figura 5](http://imageshack.com/a/img908/4466/ahhJ18.png)
 
-O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em Choose all para permitir o acesso total ao sistema.  No menu Chosen Permissions aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em Delete, caso queira remover todas as permissões a opção é o Remove All. Este procedimento é ilustrado nas figuras 6 e 7, respectivamente.
+No campo **Name** digite o nome que deseja para o usuário, em **Password** digite uma senha, em **Password Confirmation** repita a senha. Clique em **Save** para ser direcionado para as telas ilustradas nas figuras abaixo e continuar o cadastro.
+O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em ** Delete**, caso queira remover todas as permissões a opção é o **Remove All**. Este procedimento é ilustrado nas figuras abaixo:
 
 ![Figura 6]( http://imageshack.com/a/img910/8373/4Njo3D.png)
 
 ![Figura 7](http://imageshack.com/a/img911/7825/fxr9BD.png)
 
-## **8. Architecture**
-No menu Architecture (Figura 8) é possível adicionar  ou alterar APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies. Todas essas opções serão detalhadas nos próximos tópicos.
+## **6. Architecture**
+No menu Architecture (Figura abaixo) é possível adicionar  ou alterar _APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies_. Todas essas opções serão detalhadas nos próximos tópicos.
 
 ![Figura 8](http://imageshack.com/a/img908/5513/4e7Bxm.png)
 
-## 9. Cadastrar, Alterar ou Remover APIs
-Para adicionar uma API clique sobre a opção denominada APIs no menu ilustrado na figura 8. Você será direcionada para a tela a seguir:
+## 6.1. Cadastrar, Alterar ou Remover _APIs_
+Para adicionar uma_ API_ clique sobre a opção denominada **APIs** no menu ilustrado na figura do tópico 6. Você será direcionado para a tela a seguir:
 
 ![Figura 9](http://imageshack.com/a/img633/3028/asu6J0.png)
 
-No campo Name digite um nome para a API, em Version informe a versão e em Specification faça um breve descrição sobre a mesma. Depois clique em Save .
-Você será direcionado para a tela ilustrada na figura 10, onde será exibida todas as APIs cadastras até o momento.
-Para deletar uma API, selecione-a e em seguida, no menu Action selecione a opção Delete selected API, feito isso, basta confirmar a exclusão na  próxima tela clicando em Yes, I’m sure.
+No campo **Name** digite um nome para a _API_, em **Version** informe a versão e em **Specification** faça um breve descrição sobre a mesma. Depois clique em **Save**.
+Você será direcionado para a tela ilustrada na figura abaixo, onde será exibida todas as _APIs_ cadastras até o momento.
+Para deletar uma _API_, selecione-a e em seguida, no menu **Action** selecione a opção **Delete selected API**, feito isso, basta confirmar a exclusão na  próxima tela clicando em **Yes, I’m sure**.
 
 ![Figura 10](http://imageshack.com/a/img903/9820/Lp3wod.png)
 
-## 10. Cadastrar, Alterar ou Remover um DSSA
+## 6.2. Cadastrar, Alterar ou Remover um _DSSA_
 
-Para adicionar um DSSA clique sobre a opção denominada DSSAs no menu ilustrado na figura 8. Você será direcionada para a tela ilustrada na figura 11.
-No campo Name digite um nome para o DSSA, em Description uma breve descrição, em References selecione as referências disponíveis que deseja adicionar ou cadastre uma nova clicando sobre o ícone verde, em Technology selecione as tecnologias disponíveis ou cadastre uma nova clicando sobre o ícone verde, em Scenarios selecione os cenários disponíveis que deseja adicionar ou cadastre um novo clicando sobre o ícone verde. Caso não preencha todos os campos, uma mensagem de erro será apresentada.
+Para adicionar um _DSSA_ clique sobre a opção denominada **DSSAs** no menu ilustrado na figura do tópico 6. Você será direcionado para a tela ilustrada na seguinte imagem:
 
 ![Figura 11](http://imageshack.com/a/img903/8593/Al0S4p.png)
 
-## **11. Cadastrar, Alterar ou Remover Quality Scenario**
+No campo **Name** digite um nome para o _DSSA_, em **Description** uma breve descrição, em **References** selecione as referências disponíveis que deseja adicionar ou cadastre uma nova clicando sobre o ícone verde, em **Technology** selecione as tecnologias disponíveis ou cadastre uma nova clicando sobre o ícone verde, em **Scenarios** selecione os cenários disponíveis que deseja adicionar ou cadastre um novo clicando sobre o ícone verde. Caso não preencha todos os campos, uma mensagem de erro será apresentada.
 
-Para adicionar um Quality Scenario clique sobre a opção denominada Quality Scenarios no menu ilustrado na figura 8. Você será direcionada para a tela ilustrada na figura 12.
-No campo Name digite o nome do cenário, em Nf requirement  selecione os requisitos disponíveis que farão parte do cenário que esta sendo criado ou cadastre um novo clicando sobre o ícone verde. No campo Scenario selecione os cenários disponíveis cadastre um novo clicando sobre o ícone verde. Depois clique em Save.
+## **6.3. Cadastrar, Alterar ou Remover Quality Scenario**
+
+Para adicionar um _Quality Scenario_ clique sobre a opção denominada **Quality Scenarios** no menu ilustrado na figura do tópico 6. Você será direcionada para a tela ilustrada na figura abaixo:
 
 ![Figura 12](http://imageshack.com/a/img905/9850/QZVKSr.png)
 
-## **12. Cadastrar, Alterar ou Remover Reference**
+No campo **Name** digite o nome do cenário, em **Nf requirement**  selecione os requisitos disponíveis que farão parte do cenário que esta sendo criado ou cadastre um novo clicando sobre o ícone verde. No campo **Scenario** selecione os cenários disponíveis ou cadastre um novo clicando sobre o ícone verde. Depois clique em **Save**.
 
-Para adicionar uma Reference clique sobre a opção denominada References no menu ilustrado na figura 8.  Você será direcionada para a tela ilustrada na figura 13.
-No campo Title digite o título da obra a ser adicionada, em Author o nome do  autor do mesmo e em Description uma breve descrição a cerca do material. Depois clique em Save.
+## **6.4. Cadastrar, Alterar ou Remover _Reference_**
+
+Para adicionar uma _Reference_ clique sobre a opção denominada **References** no menu ilustrado na figura do tópico 6.  Você será direcionado para a tela ilustrada na próxima figura:
 
 ![Figura 13](http://imageshack.com/a/img905/355/N5ho8P.png)
 
-## 13. Cadastrar, Alterar ou Remover Technologys
+No campo **Title** digite o título da obra a ser adicionada, em **Author** o nome do  autor do mesmo e em **Description** uma breve descrição a cerca do material. Depois clique em **Save**.
 
-Para adicionar uma Technology clique sobre a opção denominada Technologys no menu ilustrado na figura 8.  Você será direcionada para a tela ilustrada na figura 14.
-No campo API clique sobre as APIs que desejada para adiciona-las à tecnologia que esta sendo criada. Para adicionar todas as APIs disponíveis clique em Choose all ou cadastre uma nova clicando sobre o ícone verde. 
-Para removê-las da Technology individualmente selecione-a, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas a opção é o Remove All.
+## 6.5. Cadastrar, Alterar ou Remover _Technologys_
+
+Para adicionar uma _Technology_ clique sobre a opção denominada **Technologys** no menu ilustrado na figura do tópico 6.  Você será direcionado para a tela ilustrada na figura abaixo.
+No campo **API** clique sobre as _APIs_ desejadas para adiciona-las à tecnologia que esta sendo criada. Para adicionar todas as _APIs_ disponíveis clique em **Choose all** ou cadastre uma nova clicando sobre o ícone verde. 
+Para removê-las da _Technology_ individualmente, selecione-a e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas, a opção é o ** Remove All**.
 
 ![Figura 14](http://imageshack.com/a/img907/5923/0VmHGc.png)
 
