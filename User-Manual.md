@@ -146,7 +146,7 @@ No campo **Term** digite o termo e em **Definition** descreva a definição do m
 
 No campo **Name** digite o nome do produto , em **Description** faça uma descrição para ele. Em **Feature** selecione as _features_ disponíveis. Depois clique em **Save**. Este processo é ilustrado na abaixo:
 
-![Figura 24](http://imageshack.com/a/img903/1865/KB2TYZ.png)
+![Figura 24](http://imageshack.com/a/img911/7434/yKCfFc.png)
 
 ## **8.5. Cadastrar, Alterar ou Remover _Projects_**
 
