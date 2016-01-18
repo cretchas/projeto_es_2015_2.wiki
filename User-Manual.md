@@ -92,7 +92,7 @@ Para removê-las da _Technology_ individualmente, selecione-a e em seguida cliqu
 
 ![Figura 14](http://imageshack.com/a/img907/5923/0VmHGc.png)
 
-## **6.6. Cadastrar, Alterar ou Remover um Scenario Detail**
+## **6.6. Cadastrar, Alterar ou Remover um _Scenario Detail_**
 
 Para adicionar um _Scenario Detail_ clique sobre a opção denominada **Scenario Details** no menu ilustrado na figura do tópico 6.  Você será direcionado para a tela ilustrada nas figuras abaixo:
 
@@ -100,7 +100,7 @@ Para adicionar um _Scenario Detail_ clique sobre a opção denominada **Scenario
 
 ![Figura 16](http://imageshack.com/a/img905/4740/oj3kQR.png)
 
-No campo **Name**  digite o nome, em **Stimulus** digite o estimulo do cenário, em **Response** digite os responsáveis pelo mesmo, em **Strategya** descreva a estratégia que será adotada, em **Feature** selecione as _features_ disponíveis para o cenário ou cadastre uma nova clicando sobre o ícone verde, em **Nf requirement**  selecione os requisitos disponíveis que farão parte do cenário ou cadastre um novo clicando sobre o ícone verde. Depois clique em **Save**.
+No campo **Name**  digite o nome, em **Stimulus** digite o estimulo do cenário, em **Response** digite os responsáveis pelo mesmo, em **Strategy** descreva a estratégia que será adotada, em **Feature** selecione as _features_ disponíveis para o cenário ou cadastre uma nova clicando sobre o ícone verde, em **Nf requirement**  selecione os requisitos disponíveis que farão parte do cenário ou cadastre um novo clicando sobre o ícone verde. Depois clique em **Save**.
 
 ## **7. Menu Requirement**
 
@@ -122,31 +122,34 @@ No próximo passo, em **Pre-Condition** descreva as condições prévias para o 
 
 ![Figura 19](http://imageshack.com/a/img903/1865/KB2TYZ.png)
 
-## **18. Cadastrar, Alterar ou Remover Feature binding times**
+
+## **8. Menu Scoping**
+No menu **Scoping**  é possível realizar o cadastro de _Feature Binding Times, Glossaries, Products_ e _Projects_.
+
+## **8.1. Cadastrar, Alterar ou Remover _Feature Binding Times_**
+No campo **Name** digite um nome para a _Feature Binding Times_, em **Description** faça uma descrição para a mesma. Em seguida, clique em **Save** para salvar. Este processo é ilustrado na imagem abaixo:
 
 ![Figura 20](http://imageshack.com/a/img905/7894/Z6enbH.png)
 
-## **19. Cadastrar, Alterar ou Remover Features**
+## **8.2. Cadastrar, Alterar ou Remover _Features_**
 
-No campo Name digite o nome da  Feature, em Description faça uma breve descrição, em Type defina o seu tipo, em  Variability selecione uma classificação para a mesma, em Binding time selecione uma Binding disponível ou clique no ícone verde para adicionar uma nova, em Parent selecione um entre as opções disponíveis ou clique no ícone verde para adicionar  uma, em Glossary selecione as palavras desejadas. Para adicionar todas clique em Choose all. Para removê-los individualmente selecione-a, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas a opção é o Remove All.
-
+No campo **Name** digite o nome da  _Feature_, em **Description** faça uma breve descrição, em **Type** defina o seu tipo, em  **Variability** selecione uma classificação para a mesma, em **Binding time** selecione uma _Binding_ disponível ou clique no ícone verde para adicionar uma nova, em **Parent** selecione um entre as opções disponíveis ou clique no ícone verde para adicionar outra, em **Glossary** selecione as palavras desejadas. Para adicionar todas clique em **Choose all**. Para removê-los individualmente selecione-a, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas a opção é o **Remove All**. A figura abaixo ilustra este processo:
 ![Figura 21](http://imageshack.com/a/img633/8620/lsDmwe.png)
-![Figura 22](http://imageshack.com/a/img903/1865/KB2TYZ.png)
 
-## **20. Cadastrar, Alterar ou Remover Glossary**
+## **8.3. Cadastrar, Alterar ou Remover _Glossary_**
 
-No campo Term digite o termo e em Definition descreva a definição do mesmo. Depois, clique em Save. A figura abaixo ilustra este processo:
+No campo **Term** digite o termo e em **Definition** descreva a definição do mesmo. Depois, clique em **Save**. A figura abaixo ilustra este processo:
 
 ![Figura 23](http://imageshack.com/a/img910/5038/2jqRmG.png)
-## **21. Cadastrar, Alterar ou Remover Products**
 
-No campo Name digite o nome do Product , em Description faça uma descrição para ele. Em Feature selecione as features disponíveis. Depois clique em Save. Este processo é ilustrado na figura 22.
+## **8.4. Cadastrar, Alterar ou Remover _Products_**
+
+No campo **Name** digite o nome do produto , em **Description** faça uma descrição para ele. Em **Feature** selecione as _features_ disponíveis. Depois clique em **Save**. Este processo é ilustrado na abaixo:
 
 ![Figura 24](http://imageshack.com/a/img903/1865/KB2TYZ.png)
 
-## **22. Cadastrar, Alterar ou Remover Projects**
+## **8.5. Cadastrar, Alterar ou Remover _Projects_**
 
-No campo Name digite o nome do Project , em Description faça a sua descrição.  No campo Product clique sobre os produtos que deseja para adicionar . Para adicionar todos clique em Choose all ou cadastre um novo clicando sobre o ícone verde. 
-Para removê-los do Project individualmente selecione-o, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o Remove All.
+No campo **Name** digite o nome do _Project_ , em **Description** faça a sua descrição.  No campo **Product** clique sobre os produtos que deseja para adicionar. Para adicionar todos clique em **Choose all** ou cadastre um novo clicando sobre o ícone verde. Para removê-los do projeto individualmente, selecione-o, e  clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o **Remove All**. A figura abaixo ilustra este processo:
 
 ![Figura 25](http://imageshack.com/a/img633/3717/Yuhs8r.png)
