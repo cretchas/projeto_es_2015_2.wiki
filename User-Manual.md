@@ -18,7 +18,7 @@ O sistema possui quatro menus principais _(Architecture, Auth, Requirement e Sco
 
 ![Figura 2](http://imageshack.com/a/img903/7726/WZGEQV.png)
 
-## **5. Auth**
+## **5. Menu Auth**
 No menu _Auth_ é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
 
 ![Figura 3](http://imageshack.com/a/img908/7200/Kx0MyZ.png)
@@ -38,13 +38,13 @@ Para cadastrar um novo usuário, no submenu denominado **User** clique na opçã
 ![Figura 5](http://imageshack.com/a/img908/4466/ahhJ18.png)
 
 No campo **Name** digite o nome que deseja para o usuário, em **Password** digite uma senha, em **Password Confirmation** repita a senha. Clique em **Save** para ser direcionado para as telas ilustradas nas figuras abaixo e continuar o cadastro.
-O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em ** Delete**, caso queira remover todas as permissões a opção é o **Remove All**. Este procedimento é ilustrado nas figuras abaixo:
+O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em **Delete**, caso queira remover todas as permissões a opção é o **Remove All**. Este procedimento é ilustrado nas figuras abaixo:
 
 ![Figura 6]( http://imageshack.com/a/img910/8373/4Njo3D.png)
 
 ![Figura 7](http://imageshack.com/a/img911/7825/fxr9BD.png)
 
-## **6. Architecture**
+## **6. Menu Architecture**
 No menu Architecture (Figura abaixo) é possível adicionar  ou alterar _APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies_. Todas essas opções serão detalhadas nos próximos tópicos.
 
 ![Figura 8](http://imageshack.com/a/img908/5513/4e7Bxm.png)
@@ -70,7 +70,7 @@ No campo **Name** digite um nome para o _DSSA_, em **Description** uma breve des
 
 ## **6.3. Cadastrar, Alterar ou Remover Quality Scenario**
 
-Para adicionar um _Quality Scenario_ clique sobre a opção denominada **Quality Scenarios** no menu ilustrado na figura do tópico 6. Você será direcionada para a tela ilustrada na figura abaixo:
+Para adicionar um _Quality Scenario_ clique sobre a opção denominada **Quality Scenarios** no menu ilustrado na figura do tópico 6. Você será direcionado para a tela ilustrada na figura abaixo:
 
 ![Figura 12](http://imageshack.com/a/img905/9850/QZVKSr.png)
 
@@ -92,32 +92,34 @@ Para removê-las da _Technology_ individualmente, selecione-a e em seguida cliqu
 
 ![Figura 14](http://imageshack.com/a/img907/5923/0VmHGc.png)
 
-## **14. Cadastrar, Alterar ou Remover um Scenario Detail**
+## **6.6. Cadastrar, Alterar ou Remover um Scenario Detail**
 
-Para adicionar uma Scenario Detail clique sobre a opção denominada Scenario Details no menu ilustrado na figura 8.  Você será direcionada para a tela ilustrada na figura 15 e 16.
-No campo Name  digite o nome, em Stimulus digite o estimulo do cenário, em Response digite os responsáveis pelo mesmo, em Strategya descreva a estratégia que será adotada, em Feature selecione as features disponíveis cenário ou cadastre uma nova clicando sobre o ícone verde, em Nf requirement  selecione os requisitos disponíveis que farão parte do cenário ou cadastre um novo clicando sobre o ícone verde. Depois clique em Save.
+Para adicionar um _Scenario Detail_ clique sobre a opção denominada **Scenario Details** no menu ilustrado na figura do tópico 6.  Você será direcionado para a tela ilustrada nas figuras abaixo:
 
 ![Figura 15](http://imageshack.com/a/img633/1102/IDP22i.png)
 
 ![Figura 16](http://imageshack.com/a/img905/4740/oj3kQR.png)
 
-## **15. Requirement**
+No campo **Name**  digite o nome, em **Stimulus** digite o estimulo do cenário, em **Response** digite os responsáveis pelo mesmo, em **Strategya** descreva a estratégia que será adotada, em **Feature** selecione as _features_ disponíveis para o cenário ou cadastre uma nova clicando sobre o ícone verde, em **Nf requirement**  selecione os requisitos disponíveis que farão parte do cenário ou cadastre um novo clicando sobre o ícone verde. Depois clique em **Save**.
 
-No menu Requirement  é possível realizar o cadastro de requisitos e de casos de uso.
+## **7. Menu Requirement**
 
+No menu **Requirement**  é possível realizar o cadastro de requisitos e de casos de uso.
 
-## **16. Cadastrar, Alterar ou Remover Requeriments**
+## **7.1. Cadastrar, Alterar ou Remover _Requeriments_**
 
-No campo Name digite o nome do requisito, em Description faça uma breve descrição, em Status defina o estado em o mesmo se encontra, em Requirement type defina o seu tipo, em Priority defina o seu nível de prioridade/importância e em Observation adicione possíveis observações inerentes aquele requisito. Em Related Features  é possível realizar este requerements com as features do projeto, para isto, basta clicar em Add another Related Feature e selecionar as features disponíveis ou clicar no ícone verde para adicionar uma nova.
+No campo **Name** digite o nome do requisito, em **Description** faça uma breve descrição, em **Status** defina o estado em que o mesmo se encontra, em **Requirement type** defina o seu tipo, em **Priority** defina o seu nível de prioridade/importância e em **Observation** adicione possíveis observações inerentes àquele requisito. Em **Related Features**  é possível relacionar este _requerement_ com as _features_ do projeto, para isto, basta clicar em **Add another Related Feature** e selecionar as _features_ disponíveis ou clicar no ícone verde para adicionar uma nova. Este processo é ilustrado abaixo:
 
 ![Figura 17](http://imageshack.com/a/img907/5859/T3su6R.png)
 
-## **17. Cadastrar, Alterar ou Remover Use cases**
+## **7.2. Cadastrar, Alterar ou Remover _Use Cases_**
 
-No campo Name digite o nome do Use cases ,em Description faça uma breve descrição, em Owner selecione os atores envolvidos com o mesmo ou clique no ícone verde para adicionar um novo. Para adicionar todos os atores disponíveis clique em Choose all. Para removê-los do caso de uso individualmente selecione-o, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o Remove All. 
-Em Feature selecione as features disponíveis ou clique no ícone verde para adicionar uma nova. Para adicionar todas os as features disponíveis clique em Choose all. Caso queira remover todas a opção é o Remove All. Depois clique em Save. Este processo é ilustrado na figura 18.
-
+No campo **Name** digite o nome do _Use case_,em **Description** faça uma breve descrição, em **Owner** selecione os atores envolvidos com o mesmo ou clique no ícone verde para adicionar um novo. Para adicionar todos os atores disponíveis clique em **Choose all**. Para removê-los do caso de uso individualmente, selecione-o, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o **Remove All**. 
+Em **Feature** selecione as _features_ disponíveis ou clique no ícone verde para adicionar uma nova. Para adicionar todas as _features_ disponíveis clique em **Choose all**. Caso queira remover todas a opção é o **Remove All**. Depois clique em **Save**. Este processo é ilustrado na figura abaixo.
 ![Figura 18](http://imageshack.com/a/img911/4306/Tuct1l.png)
+
+No próximo passo, em **Pre-Condition** descreva as condições prévias para o caso de uso. Em **Main Steps** descreva os passos principais do mesmo, e em **Secondary Steps**, os passos secundários. A figura abaixo ilustra este processo:
+
 ![Figura 19](http://imageshack.com/a/img903/1865/KB2TYZ.png)
 
 ## **18. Cadastrar, Alterar ou Remover Feature binding times**
