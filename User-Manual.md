@@ -1,33 +1,34 @@
 ## **1.	Introdução**
-
-O Splarch é um Sistema que foi desenvolvido com o objetivo de documentar um DSSA (Domain-Specific Software Architecture), ou seja, a arquitetura de software especifica do domínio, de modo que o usuário cadastre os produtos que deverão conter em determinada arquitetura. Esse procedimento poderá ser realizado antes da implementação do software ou após, possibilitando assim, uma avaliação e validação consistente do processo de desenvolvimento.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             O Sistema Splarch foi desenvolvido com o objetivo de documentar um **DSAs (Domain-Specific Software Architecture)**, ou seja, a arquitetura de software especifica do domínio, de modo que o usuário cadastre os produtos que deverão conter em determinada arquitetura. Esse procedimento poderá ser realizado antes da implementação do software ou após, possibilitando assim, uma avaliação e validação consistente do processo de desenvolvimento.
 
 ## **2.	Usuários do Sistema**
-O sistema contém diferentes tipos de usuários, cada um possui acesso a diversas funcionalidades que estarão disponíveis de acordo com o seu perfil, podendo ele ser um usuário do tipo administrador tendo livre acesso livre a todas as funcionalidades do **_software_** ou um usuário secundário que terá acesso aos recursos do programa de acordo o seu cargo/função no projeto.
+O sistema contém diferentes tipos de usuários, cada um possui acesso a diversas funcionalidades que estarão disponíveis de acordo com o seu perfil, podendo ele ser um usuário do tipo administrador tendo livre acesso livre a todas as funcionalidades do _software_ ou um usuário secundário que terá acesso aos recursos do programa de acordo o seu cargo/função no projeto.
 
 ## **3. Login**
-Para ter acesso às funcionalidades do sistema, é necessário que o usuário possua seus dados de acesso, sendo eles o username e o password, que deverão ser digitados nos campos correspondentes, conforme a imagem abaixo:
+Para ter acesso às funcionalidades do sistema, é necessário que o usuário possua seus dados de acesso, sendo eles o _username_ e o _password_, que deverão ser digitados nos campos correspondentes, conforme a imagem abaixo:
 
 ![Figura 1](http://imageshack.com/a/img905/4229/8xaUrt.png)
 
 ## **4. Tela Home**
 
-Após efetuar o login, você terá acesso à tela inicial do sistema, contendo todos os recursos disponíveis ao seu tipo de usuário.
+Após efetuar o _login_, você terá acesso à tela inicial do sistema, contendo todos os recursos disponíveis ao seu tipo de usuário.
 
-O sistema possui quatro menus principais (Architecture, Auth, Requirement e Scoping) compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
+O sistema possui quatro menus principais _(Architecture, Auth, Requirement e Scoping)_ compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
 
-![Figura 1](http://imageshack.com/a/img903/7726/WZGEQV.png)
+![Figura 2](http://imageshack.com/a/img903/7726/WZGEQV.png)
 
 ## **5. Auth**
-No menu Auth é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
+No menu _Auth_ é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
 
 ![Figura 3](http://imageshack.com/a/img908/7200/Kx0MyZ.png)
 
 ## **6. Cadastrar ou Alterar Grupo**
-Para cadastrar um novo grupo, no submenu denominado Group clique na opção Add para adicionar ou Change para alterar um grupo, você será direcionado para a janela ilustrada na figura 4.
-No campo Name digite o nome que deseja para o grupo, em seguida escolha as permissões que deseja atribuir para o mesmo. Dê um clique duplo sobre a função desejada ou clique em Choose all para permitir o acesso total ao sistema.  No menu Chosen Permissions aparecerá todas as permissões atribuídas ao grupo. Para removê-las individualmente selecione-a e em seguida clique em Delete, caso queira remover todas as permissões, a opção é o Remove All.
+
+Para cadastrar um novo grupo, no submenu denominado **Group** clique na opção **Add** para adicionar ou **Change** para alterar um grupo, você será direcionado para a janela ilustrada na figura abaixo.
 
 ![Figura 4](http://imageshack.com/a/img633/6660/arXD8K.png)
+
+No campo **Name** digite o nome que deseja para o grupo, em seguida escolha as permissões que deseja atribuir para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao grupo. Para removê-las individualmente selecione-a e em seguida clique em **Delete**, caso queira remover todas as permissões, a opção é o **Remove All**.
 
 ## **7. Cadastrar ou Alterar Usuário**
 
