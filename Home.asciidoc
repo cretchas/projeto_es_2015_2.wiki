@@ -1,3 +1,3 @@
 # SPLArch
 
-Seja Bem Vindo ao Splarch, uma aplicação web voltada para a documentação de desenvolvimento de software, permitindo a emissão de documentos personalizados com diferentes pontos de vista de implementação de software.
+Seja Bem Vindo ao Splarch, sua aplicação Web que auxilia no gerenciamento do processo de prototipação de softwares com emissão de documentos personalizados com diferentes pontos de vista e avaliação, proporcionando uma validação consistente do processo de desenvolvimento de sistemas.
