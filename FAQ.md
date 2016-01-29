@@ -15,11 +15,11 @@ Não. O sistema pode ser utilizado gratuitamente.
  
 **4. Quem pode utilizá-lo?**              	
  
-O Splarch poderá ser utilizado por estudantes ou profissionais que trabalhem com desenvolvimento de softwares ou gerenciamento de projetos.
+O Splarch poderá ser utilizado por estudantes ou profissionais que trabalhem com desenvolvimento de softwares ou gerenciamento de projetos ou por pessoas que tenham interesse pela área.
  
 **5. Como utilizá-lo?**
 
-Para obter informações detalhadas sobre o uso do sistema consulte o manual do usuário.
+Para obter informações detalhadas sobre o uso do sistema, consulte o manual do usuário.
  
 **6. É necessário possuir internet para utilizar o sistema?**
 
