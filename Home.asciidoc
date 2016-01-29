@@ -1,3 +1,5 @@
 # SPLArch
 
 Seja Bem Vindo ao Splarch, sua aplicação Web que auxilia no gerenciamento do processo de prototipação de softwares com emissão de documentos personalizados com diferentes pontos de vista e avaliação, proporcionando uma validação consistente do processo de desenvolvimento de sistemas.
+
+image::http://imageshack.com/a/img921/8708/b8TYdx.png[Figura 1]
