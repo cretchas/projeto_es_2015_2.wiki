@@ -12,11 +12,11 @@ Para o desenvolvido do sistema, foram utilizadas as seguintes tecnologias:
 
 * Python versão 2.7
 * Django versão 1.5
-* django-admin-bootstrapped versão 1.6.9
-* django-bootstrap3 versão .5.1.1
-* html5lib versão 0.9999999
+* Django-admin-bootstrapped versão 1.6.9
+* Django-bootstrap3 versão .5.1.1
+* Html5lib versão 0.9999999
 * Pillow versão 3.0.0
-* pisa versão 3.0.33
-* reportlab versão 2.6
-* django-mptt versão 0.7.
+* Pisa versão 3.0.33
+* Reportlab versão 2.6
+* Django-mptt versão 0.7.
 
