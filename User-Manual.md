@@ -8,7 +8,7 @@ O sistema contém diferentes tipos de usuários, cada um possui acesso a diversa
 ## **3. Login**
 Para ter acesso às funcionalidades do sistema, é necessário que o usuário possua seus dados de acesso, sendo eles o _username_ e o _password_, que deverão ser digitados nos campos correspondentes, conforme a imagem abaixo:
 
-![Figura 1](http://imageshack.com/a/img905/4229/8xaUrt.png)
+![Figura 1](http://imageshack.com/a/img921/1218/1mzhay.png)
 
 ## **4. Tela Home**
 
@@ -16,7 +16,7 @@ Após efetuar o _login_, você terá acesso à tela inicial do sistema, contendo
 
 O sistema possui quatro menus principais _(Architecture, Auth, Requirement e Scoping)_ compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
 
-![Figura 2](http://imageshack.com/a/img903/7726/WZGEQV.png)
+![Figura 2](http://imageshack.com/a/img921/8708/b8TYdx.png)
 
 ## **5. Menu Auth**
 No menu _Auth_ é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
