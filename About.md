@@ -4,8 +4,4 @@ O presente projeto foi desenvolvido com base nos conceitos da metodologia aborda
 
 ## A Equipe
 
-A equipe é composta pelos alunos:
-Airton Ribeiro, 
-Cátia Oliveira, 
-Cremildo Lima, 
-Fagner Pinheiro, Italo Miranda, Joabe Pinheiro, Leonardo Aguiar, Mateus Coqueiro, Ramon Maciel e Randler Ferraz, todos do curso de Sistemas de Informação, do Instituto Federal de Educação, Ciência e Tecnologia da Bahia – IFBA – campus Vitória da Conquista, do VI Semestre, na disciplina de Engenharia de Software, sob o comando do Prof. Me Crescencio Lima.
+A equipe é composta pelos alunos: Airton Ribeiro, Cátia Oliveira,Cremildo Lima, Fagner Pinheiro, Italo Miranda, Joabe Pinheiro, Leonardo Aguiar, Mateus Coqueiro, Ramon Maciel e Randler Ferraz, todos do curso de Sistemas de Informação, do Instituto Federal de Educação, Ciência e Tecnologia da Bahia – IFBA – campus Vitória da Conquista, do VI Semestre, na disciplina de Engenharia de Software, sob o comando do Prof. Me Crescencio Lima.
