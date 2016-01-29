@@ -1,1 +1,3 @@
-SPLArch is a web application that helps software development documentation, allowing the issuance of personalized documents with different views of software implementation
+SPLArch
+
+Seja Bem Vindo ao SPLArch, uma aplicação web voltada para a documentação de desenvolvimento de software, permitindo a emissão de documentos personalizados com diferentes pontos de vista de implementação de software.
