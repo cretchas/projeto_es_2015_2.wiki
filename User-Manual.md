@@ -14,7 +14,7 @@ Caso um dos campos seja digitado incorretamente, uma mensagem de erro aparecerá
 ## **4. Tela Home**
 
 Após efetuar o _login_, você terá acesso à tela inicial do sistema, contendo todos os recursos disponíveis ao seu tipo de usuário.
-Na canto superior da tela existem três menus(_Tour_, _FAQ_ , _Other Options_) e logo abaixo temos quatro blocos principais _(Architecture, Auth, Requirement e Scoping)_ compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
+Na canto superior da tela existem três opções(_Tour_, _FAQ_ , e _Other Options_) e logo abaixo temos quatro blocos principais _(Architecture, Auth, Requirement e Scoping)_ compostos de diversas funcionalidades que serão apresentadas ao longo deste manual.
 
 ![Figura 2](http://imageshack.com/a/img921/8708/b8TYdx.png)
 
@@ -24,32 +24,37 @@ Este Menu proporciona ao usuário a possibilidade de navegar pelas funcionalidad
 
 ![Figura 3](http://imageshack.com/a/img922/7084/MTEyKf.png)
 
-## **6. Menu Other Options**
+## **6. Menu FAQ**
 
-Este Menu
-## **6. Menu Auth**
+## **7. Menu Other Options**
+
+Este menu é composto por duas opções : _Auth_ e __FAQ__.
+
+![Figura 4](http://imageshack.com/a/img922/5991/LMqWil.png)
+
+
+## **7.1 Menu Auth**
 No menu _Auth_ é possível realizar o cadastro de novos Grupos ou Usuários para o sistema.
 
-![Figura 3](http://imageshack.com/a/img908/7200/Kx0MyZ.png)
+![Figura 5](http://imageshack.com/a/img922/3337/eFw6Fh.png)
 
-## **5.1. Cadastrar ou Alterar Grupo**
+## **7.1.2 Cadastrar ou Alterar Grupo**
 
 Para cadastrar um novo grupo, no submenu denominado **Group** clique na opção **Add** para adicionar ou **Change** para alterar um grupo, você será direcionado para a janela ilustrada na figura abaixo.
 
-![Figura 4](http://imageshack.com/a/img633/6660/arXD8K.png)
+![Figura 6](http://imageshack.com/a/img922/3059/gi6qoK.png)
 
 No campo **Name** digite o nome que deseja para o grupo, em seguida escolha as permissões que deseja atribuir para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao grupo. Para removê-las individualmente selecione-a e em seguida clique em **Delete**, caso queira remover todas as permissões, a opção é o **Remove All**.
 
-## **5.2. Cadastrar ou Alterar Usuário**
+## **7.1.2 Cadastrar ou Alterar Usuário**
 
 Para cadastrar um novo usuário, no submenu denominado **User** clique na opção **Add** para adicionar ou **Change** para alterar um usuário, você será direcionado para a janela ilustrada na figura abaixo:
 
-![Figura 5](http://imageshack.com/a/img908/4466/ahhJ18.png)
+![Figura 7](http://imageshack.com/a/img924/3051/ZqY7hG.png)
 
 No campo **Name** digite o nome que deseja para o usuário, em **Password** digite uma senha, em **Password Confirmation** repita a senha. Clique em **Save** para ser direcionado para as telas ilustradas nas figuras abaixo e continuar o cadastro.
 O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em **Delete**, caso queira remover todas as permissões a opção é o **Remove All**. Este procedimento é ilustrado nas figuras abaixo:
 
-![Figura 6]( http://imageshack.com/a/img910/8373/4Njo3D.png)
 
 ![Figura 7](http://imageshack.com/a/img911/7825/fxr9BD.png)
 
