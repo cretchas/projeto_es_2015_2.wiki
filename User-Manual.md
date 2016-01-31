@@ -28,7 +28,7 @@ Este Menu proporciona ao usuário a possibilidade de navegar pelas funcionalidad
 
 ## **7. Menu Other Options**
 
-Este menu é composto por duas opções : _Auth_ e __FAQ__.
+Este menu é composto por duas opções : _Auth_ e FAQ.
 
 ![Figura 4](http://imageshack.com/a/img922/5991/LMqWil.png)
 
@@ -53,10 +53,19 @@ Para cadastrar um novo usuário, no submenu denominado **User** clique na opçã
 ![Figura 7](http://imageshack.com/a/img924/3051/ZqY7hG.png)
 
 No campo **Name** digite o nome que deseja para o usuário, em **Password** digite uma senha, em **Password Confirmation** repita a senha. Clique em **Save** para ser direcionado para as telas ilustradas nas figuras abaixo e continuar o cadastro.
-O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em **Delete**, caso queira remover todas as permissões a opção é o **Remove All**. Este procedimento é ilustrado nas figuras abaixo:
+O próximo passo é incluir informações adicionais sobre o usuário, selecionar o grupo ao qual ele fará parte ou apenas determinar permissões específicas para o mesmo. Dê um clique duplo sobre a função desejada ou clique em **Choose all** para permitir o acesso total ao sistema.  No menu **Chosen Permissions** aparecerá todas as permissões atribuídas ao usuário. Para removê-las individualmente selecione-a e em seguida clique em **Delete**, caso queira remover todas as permissões a opção é o **Remove All**. Este procedimento é ilustrado na figura abaixo:
+
+![Figura 8](http://imageshack.com/a/img921/3489/g9IAYW.png)
+
+## **7.2 Menu FAQ Options**
+
+No menu FAQ Options é possível realizar o cadastro de Perguntas Frequentes ou Tópicos para agrupa-las. A figura abaixo trás a ilustração deste menu:
+
+![Figura 9](http://imageshack.com/a/img921/3065/sGKmCj.png)
+
+## **7.2.1 Cadastrar ou Alterar Frequent Asked Question**
 
 
-![Figura 7](http://imageshack.com/a/img911/7825/fxr9BD.png)
 
 ## **6. Menu Architecture**
 No menu Architecture (Figura abaixo) é possível adicionar  ou alterar _APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies_. Todas essas opções serão detalhadas nos próximos tópicos.
