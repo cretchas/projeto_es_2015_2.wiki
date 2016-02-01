@@ -65,14 +65,26 @@ No menu FAQ Options é possível realizar o cadastro de Perguntas Frequentes ou 
 
 ## **7.2.1 Cadastrar ou Alterar Frequent Asked Question**
 
+Para cadastrar uma nova Pergunta Frequente, no submenu denominado **Frequently Asked Questions** clique na opção **Add** para adicionar ou **Change** para alterar, você será direcionado para a janela ilustrada na figura abaixo.
 
+![Figura 10](http://imageshack.com/a/img923/5388/pOem1T.png)
 
-## **6. Menu Architecture**
+No campo **Question** digite a pergunta desejada, em **Answer** a resposta para a mesma, em **Topic** a classifique de acordo o seu tema, em **Slug** digite uma espécie de palavra chave para a questão, em **Status** defina o seu status, em **Sort order** defina a sua ordem de classificação, em **Created on** defina a data e hora de criação, em **Updated on** a data e hora da alteração, se for o caso, em **Created by** selecione o autor, em **Updated by** selecione o responsável pela atualização. Depois clique em **Save**.
+
+## **7.2.2 Cadastrar ou Alterar Topics**
+
+Para cadastrar um novo Tópico, no submenu denominado **Topics** clique na opção **Add** para adicionar ou **Change** para alterar, você será direcionado para a janela ilustrada na figura abaixo.
+
+![Figura 11](http://imageshack.com/a/img922/5721/EFfbAY.png)
+
+No campo **Name** digite o nome do tópico, em **Slug** digite uma espécie de palavra chave para aquele tópico, em **Sort order** defina a sua ordem de classificação. Depois clique em **Save**.
+
+## **8. Menu Architecture**
 No menu Architecture (Figura abaixo) é possível adicionar  ou alterar _APIs, DSSAs, Quality Scenarios, Referencess,  Scenario Details e  Technologies_. Todas essas opções serão detalhadas nos próximos tópicos.
 
-![Figura 8](http://imageshack.com/a/img908/5513/4e7Bxm.png)
+![Figura 12](http://imageshack.com/a/img924/3417/eGRsD0.png)
 
-## 6.1. Cadastrar, Alterar ou Remover _APIs_
+## 8.1. Cadastrar, Alterar ou Remover _APIs_
 Para adicionar uma_ API_ clique sobre a opção denominada **APIs** no menu ilustrado na figura do tópico 6. Você será direcionado para a tela a seguir:
 
 ![Figura 9](http://imageshack.com/a/img633/3028/asu6J0.png)
