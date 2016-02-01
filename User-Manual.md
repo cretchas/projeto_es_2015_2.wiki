@@ -87,53 +87,60 @@ No menu Architecture (Figura abaixo) é possível adicionar  ou alterar _APIs, D
 ## 8.1. Cadastrar, Alterar ou Remover _APIs_
 Para adicionar uma_ API_ clique sobre a opção denominada **APIs** no menu ilustrado na figura do tópico 6. Você será direcionado para a tela a seguir:
 
-![Figura 9](http://imageshack.com/a/img633/3028/asu6J0.png)
+![Figura 13](http://imageshack.com/a/img922/1530/elVaBy.png)
 
 No campo **Name** digite um nome para a _API_, em **Version** informe a versão e em **Specification** faça um breve descrição sobre a mesma. Depois clique em **Save**.
 Você será direcionado para a tela ilustrada na figura abaixo, onde será exibida todas as _APIs_ cadastras até o momento.
 Para deletar uma _API_, selecione-a e em seguida, no menu **Action** selecione a opção **Delete selected API**, feito isso, basta confirmar a exclusão na  próxima tela clicando em **Yes, I’m sure**.
 
-![Figura 10](http://imageshack.com/a/img903/9820/Lp3wod.png)
+![Figura 14](http://imageshack.com/a/img924/9604/9vnZMC.png)
 
-## 6.2. Cadastrar, Alterar ou Remover um _DSSA_
+## 8.2. Cadastrar, Alterar ou Remover um _DSSA_
 
-Para adicionar um _DSSA_ clique sobre a opção denominada **DSSAs** no menu ilustrado na figura do tópico 6. Você será direcionado para a tela ilustrada na seguinte imagem:
+Para adicionar um _DSSA_ clique sobre a opção denominada **DSSAs** no menu ilustrado na figura do tópico 8. Você será direcionado para a tela ilustrada na seguinte imagem:
 
-![Figura 11](http://imageshack.com/a/img903/8593/Al0S4p.png)
+![Figura 15](http://imageshack.com/a/img923/5743/OwujLM.png)
 
 No campo **Name** digite um nome para o _DSSA_, em **Description** uma breve descrição, em **References** selecione as referências disponíveis que deseja adicionar ou cadastre uma nova clicando sobre o ícone verde, em **Technology** selecione as tecnologias disponíveis ou cadastre uma nova clicando sobre o ícone verde, em **Scenarios** selecione os cenários disponíveis que deseja adicionar ou cadastre um novo clicando sobre o ícone verde. Caso não preencha todos os campos, uma mensagem de erro será apresentada.
 
-## **6.3. Cadastrar, Alterar ou Remover Quality Scenario**
+## **8.3. Cadastrar, Alterar ou Remover Quality Scenario Document**
 
-Para adicionar um _Quality Scenario_ clique sobre a opção denominada **Quality Scenarios** no menu ilustrado na figura do tópico 6. Você será direcionado para a tela ilustrada na figura abaixo:
+Para adicionar um Quality Scenario Document clique sobre a opção denominada **Quality Scenario Documents** no menu ilustrado na figura do tópico 8. Você será direcionado para a tela ilustrada abaixo.
 
-![Figura 12](http://imageshack.com/a/img905/9850/QZVKSr.png)
+![Figura 16](http://imageshack.com/a/img924/9227/A4dl66.png)
+
+No campo **Introduction** faça uma breve introdução, em **References** clique sobre as referências desejadas para adiciona-las . Para adicionar todas as referências  disponíveis clique em **Choose all** ou cadastre uma nova clicando sobre o ícone verde. Para removê-las individualmente, selecione-a e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas, a opção é o** Remove All**. Em **Quality scenarios** clique sobre cenários desejados para adiciona-los . Para adicionar todos os cenários disponíveis clique em **Choose all** ou cadastre um novo clicando sobre o ícone verde. Para removê-los individualmente, selecione-o e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos, a opção é o **Remove All**. Depois clique em **Save**.
+
+## **8.4. Cadastrar, Alterar ou Remover Quality Scenario**
+
+Para adicionar um _Quality Scenario_ clique sobre a opção denominada **Quality Scenarios** no menu ilustrado na figura do tópico 8. Você será direcionado para a tela ilustrada na figura abaixo:
+
+![Figura 17](http://imageshack.com/a/img922/598/NCX0Jp.png)
 
 No campo **Name** digite o nome do cenário, em **Nf requirement**  selecione os requisitos disponíveis que farão parte do cenário que esta sendo criado ou cadastre um novo clicando sobre o ícone verde. No campo **Scenario** selecione os cenários disponíveis ou cadastre um novo clicando sobre o ícone verde. Depois clique em **Save**.
 
-## **6.4. Cadastrar, Alterar ou Remover _Reference_**
+## **8.5. Cadastrar, Alterar ou Remover _Reference_**
 
-Para adicionar uma _Reference_ clique sobre a opção denominada **References** no menu ilustrado na figura do tópico 6.  Você será direcionado para a tela ilustrada na próxima figura:
+Para adicionar uma _Reference_ clique sobre a opção denominada **References** no menu ilustrado na figura do tópico 8.  Você será direcionado para a tela ilustrada na próxima figura:
 
-![Figura 13](http://imageshack.com/a/img905/355/N5ho8P.png)
+![Figura 18](http://imageshack.com/a/img923/8898/eQ7sAE.png)
 
 No campo **Title** digite o título da obra a ser adicionada, em **Author** o nome do  autor do mesmo e em **Description** uma breve descrição a cerca do material. Depois clique em **Save**.
 
-## 6.5. Cadastrar, Alterar ou Remover _Technologys_
+## 8.6. Cadastrar, Alterar ou Remover _Technologys_
 
-Para adicionar uma _Technology_ clique sobre a opção denominada **Technologys** no menu ilustrado na figura do tópico 6.  Você será direcionado para a tela ilustrada na figura abaixo.
+Para adicionar uma _Technology_ clique sobre a opção denominada **Technologys** no menu ilustrado na figura do tópico 8.  Você será direcionado para a tela ilustrada na figura abaixo.
+
+![Figura 19](http://imageshack.com/a/img924/4383/qxj2OJ.png)
+
 No campo **API** clique sobre as _APIs_ desejadas para adiciona-las à tecnologia que esta sendo criada. Para adicionar todas as _APIs_ disponíveis clique em **Choose all** ou cadastre uma nova clicando sobre o ícone verde. 
-Para removê-las da _Technology_ individualmente, selecione-a e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas, a opção é o ** Remove All**.
+Para removê-las da _Technology_ individualmente, selecione-a e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas, a opção é o ** Remove All**. Depois clique em **Save**.
 
-![Figura 14](http://imageshack.com/a/img907/5923/0VmHGc.png)
+## **8.7. Cadastrar, Alterar ou Remover um _Scenario Detail_**
 
-## **6.6. Cadastrar, Alterar ou Remover um _Scenario Detail_**
+Para adicionar um _Scenario Detail_ clique sobre a opção denominada **Scenario Details** no menu ilustrado na figura do tópico 8.  Você será direcionado para a tela ilustrada na figura abaixo:
 
-Para adicionar um _Scenario Detail_ clique sobre a opção denominada **Scenario Details** no menu ilustrado na figura do tópico 6.  Você será direcionado para a tela ilustrada nas figuras abaixo:
-
-![Figura 15](http://imageshack.com/a/img633/1102/IDP22i.png)
-
-![Figura 16](http://imageshack.com/a/img905/4740/oj3kQR.png)
+![Figura 20](http://imageshack.com/a/img924/89/aOgntP.png)
 
 No campo **Name**  digite o nome, em **Stimulus** digite o estimulo do cenário, em **Response** digite os responsáveis pelo mesmo, em **Strategy** descreva a estratégia que será adotada, em **Feature** selecione as _features_ disponíveis para o cenário ou cadastre uma nova clicando sobre o ícone verde, em **Nf requirement**  selecione os requisitos disponíveis que farão parte do cenário ou cadastre um novo clicando sobre o ícone verde. Depois clique em **Save**.
 
