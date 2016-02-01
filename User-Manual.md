@@ -26,6 +26,10 @@ Este Menu proporciona ao usuário a possibilidade de navegar pelas funcionalidad
 
 ## **6. Menu FAQ**
 
+No menu FAQ é possível ver todas as perguntas frequentes que foram cadastradas no sistema, a figura abaixo ilustra esta tela.
+
+![FAQ](http://imageshack.com/a/img922/7285/fZNjDa.png)
+
 ## **7. Menu Other Options**
 
 Este menu é composto por duas opções : _Auth_ e FAQ.
