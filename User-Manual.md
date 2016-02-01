@@ -109,7 +109,7 @@ Para adicionar um Quality Scenario Document clique sobre a opção denominada **
 
 ![Figura 16](http://imageshack.com/a/img924/9227/A4dl66.png)
 
-No campo **Introduction** faça uma breve introdução, em **References** clique sobre as referências desejadas para adiciona-las . Para adicionar todas as referências  disponíveis clique em **Choose all** ou cadastre uma nova clicando sobre o ícone verde. Para removê-las individualmente, selecione-a e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas, a opção é o** Remove All**. Em **Quality scenarios** clique sobre cenários desejados para adiciona-los . Para adicionar todos os cenários disponíveis clique em **Choose all** ou cadastre um novo clicando sobre o ícone verde. Para removê-los individualmente, selecione-o e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos, a opção é o **Remove All**. Depois clique em **Save**.
+No campo **Introduction** faça uma breve introdução, em **References** clique sobre as referências desejadas para adiciona-las . Para adicionar todas as referências  disponíveis clique em **Choose all** ou cadastre uma nova clicando sobre o ícone verde. Para removê-las individualmente, selecione-a e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas, a opção é o **Remove All**. Em **Quality scenarios** clique sobre cenários desejados para adiciona-los . Para adicionar todos os cenários disponíveis clique em **Choose all** ou cadastre um novo clicando sobre o ícone verde. Para removê-los individualmente, selecione-o e em seguida clique na setinha que aponta para a esquerda, caso queira remover todos, a opção é o **Remove All**. Depois clique em **Save**.
 
 ## **8.4. Cadastrar, Alterar ou Remover Quality Scenario**
 
@@ -125,7 +125,7 @@ Para adicionar uma _Reference_ clique sobre a opção denominada **References** 
 
 ![Figura 18](http://imageshack.com/a/img923/8898/eQ7sAE.png)
 
-No campo **Title** digite o título da obra a ser adicionada, em **Author** o nome do  autor do mesmo e em **Description** uma breve descrição a cerca do material. Em **Publisher** a editora, em **Pages** o número de páginas da obra,  em **Number** o número de edição, em **Year** o ano da edição, em **Volume **o volume ou tomo do mesmo. Depois clique em **Save**.
+No campo **Title** digite o título da obra a ser adicionada, em **Author** o nome do  autor do mesmo e em **Description** uma breve descrição a cerca do material. Em **Publisher** a editora, em **Pages** o número de páginas da obra,  em **Number** o número de edição, em **Year** o ano da edição, em **Volume** o volume ou tomo do mesmo. Depois clique em **Save**.
 
 ## 8.6. Cadastrar, Alterar ou Remover _Technologys_
 
@@ -153,7 +153,7 @@ No menu **Requirement** (Figura abaixo) é possível realizar o cadastro de requ
 
 No campo **Name** digite o nome do requisito, em **Description** faça uma breve descrição, em **Status** defina o estado em que o mesmo se encontra, em **Requirement type** defina o seu tipo, em **Priority** defina o seu nível de prioridade/importância e em **Observation** adicione possíveis observações inerentes àquele requisito. Em **Related Features**  é possível relacionar este _requerement_ com as _features_ do projeto, para isto, basta clicar em **Add another Related Feature** e selecionar as _features_ disponíveis ou clicar no ícone verde para adicionar uma nova. Este processo é ilustrado abaixo:
 
-![Figura 22](http://imageshack.com/a/img922/1458/2ikeYF.png)
+![Figura 22](http://imageshack.com/a/img923/2807/Dpu5Pm.png)
 
 ## **9.2. Cadastrar, Alterar ou Remover _Use Cases_**
 
@@ -163,33 +163,37 @@ No próximo passo, em **Pre-Condition** descreva as condições prévias para o 
 
 ![Figura 23](http://imageshack.com/a/img924/9571/8vNvFM.png)
 
-## **8. Menu Scoping**
-No menu **Scoping**  é possível realizar o cadastro de _Feature Binding Times, Glossaries, Products_ e _Projects_.
+## **10. Menu Scoping**
+No menu **Scoping** (Figura abaixo)  é possível realizar o cadastro de _Feature Binding Times, Glossaries, Products_ e _Projects_.
 
-## **8.1. Cadastrar, Alterar ou Remover _Feature Binding Times_**
+![Figura 24](http://imageshack.com/a/img922/6111/2sos85.png)
+
+## **10.1. Cadastrar, Alterar ou Remover _Feature Binding Times_**
+
 No campo **Name** digite um nome para a _Feature Binding Times_, em **Description** faça uma descrição para a mesma. Em seguida, clique em **Save** para salvar. Este processo é ilustrado na imagem abaixo:
 
-![Figura 20](http://imageshack.com/a/img905/7894/Z6enbH.png)
+![Figura 25](http://imageshack.com/a/img923/1623/f809Fe.png)
 
-## **8.2. Cadastrar, Alterar ou Remover _Features_**
+## **10.2. Cadastrar, Alterar ou Remover _Features_**
 
 No campo **Name** digite o nome da  _Feature_, em **Description** faça uma breve descrição, em **Type** defina o seu tipo, em  **Variability** selecione uma classificação para a mesma, em **Binding time** selecione uma _Binding_ disponível ou clique no ícone verde para adicionar uma nova, em **Parent** selecione um entre as opções disponíveis ou clique no ícone verde para adicionar outra, em **Glossary** selecione as palavras desejadas. Para adicionar todas clique em **Choose all**. Para removê-los individualmente selecione-a, e em seguida clique na setinha que aponta para a esquerda, caso queira remover todas a opção é o **Remove All**. A figura abaixo ilustra este processo:
-![Figura 21](http://imageshack.com/a/img633/8620/lsDmwe.png)
 
-## **8.3. Cadastrar, Alterar ou Remover _Glossary_**
+![Figura 26](http://imageshack.com/a/img923/1623/f809Fe.png)
+
+## **10.3. Cadastrar, Alterar ou Remover _Glossary_**
 
 No campo **Term** digite o termo e em **Definition** descreva a definição do mesmo. Depois, clique em **Save**. A figura abaixo ilustra este processo:
 
-![Figura 23](http://imageshack.com/a/img910/5038/2jqRmG.png)
+![Figura 27](http://imageshack.com/a/img921/6176/DIfI0b.png)
 
-## **8.4. Cadastrar, Alterar ou Remover _Products_**
+## **10.4. Cadastrar, Alterar ou Remover _Products_**
 
 No campo **Name** digite o nome do produto , em **Description** faça uma descrição para ele. Em **Feature** selecione as _features_ disponíveis. Depois clique em **Save**. Este processo é ilustrado na abaixo:
 
-![Figura 24](http://imageshack.com/a/img911/7434/yKCfFc.png)
+![Figura 28](http://imageshack.com/a/img924/3918/03uIDb.png)
 
-## **8.5. Cadastrar, Alterar ou Remover _Projects_**
+## **10.5. Cadastrar, Alterar ou Remover _Projects_**
 
 No campo **Name** digite o nome do _Project_ , em **Description** faça a sua descrição.  No campo **Product** clique sobre os produtos que deseja para adicionar. Para adicionar todos clique em **Choose all** ou cadastre um novo clicando sobre o ícone verde. Para removê-los do projeto individualmente, selecione-o, e  clique na setinha que aponta para a esquerda, caso queira remover todos a opção é o **Remove All**. A figura abaixo ilustra este processo:
 
-![Figura 25](http://imageshack.com/a/img633/3717/Yuhs8r.png)
+![Figura 29](http://imageshack.com/a/img921/9201/Kvzg0g.png)
