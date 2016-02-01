@@ -1,12 +1,12 @@
-Clone the project
+Clonar o Projeto
 
         gitclone https://github.com/cretchas/projeto_es_2015_2.git
 
-Create the database
+Criar o Banco de Dados
 
         cd project_path
         manage.py syncdb
 
-Run project
+Executar o Projeto
 
         manage.py runserver
