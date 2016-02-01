@@ -26,7 +26,7 @@ Este Menu proporciona ao usuário a possibilidade de navegar pelas funcionalidad
 
 ## **6. Menu FAQ**
 
-No menu FAQ é possível ver todas as perguntas frequentes que foram cadastradas no sistema, a figura abaixo ilustra esta tela.
+No menu FAQ é possível ver todas as perguntas frequentes que foram cadastradas no sistema, elas são agrupadas por tópicos. A figura abaixo ilustra esta tela.
 
 ![FAQ](http://imageshack.com/a/img922/7285/fZNjDa.png)
 
